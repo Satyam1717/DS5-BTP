@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+runs/
+demo_out/
+demo_figures/
+*.pt
+*.safetensors

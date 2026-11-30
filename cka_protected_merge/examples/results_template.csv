@@ -1,0 +1,7 @@
+Benchmark,Gemma (Target),Qwen (Source),Merged Model
+GSM8K,52.0,85.4,55.1
+MMLU-STEM,35.2,68.9,36.8
+MMLU-Humanities,40.8,52.1,39.3
+HellaSwag,62.3,70.8,61.1
+ARC-Challenge,38.4,55.6,37.9
+MMLU (overall),38.6,60.3,38.0
