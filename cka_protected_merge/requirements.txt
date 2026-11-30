@@ -1,0 +1,12 @@
+# core (method, LS-Merge operations, visualisation)
+torch>=2.1
+transformers>=4.50      # Gemma-3 support
+numpy
+matplotlib
+pyyaml
+accelerate              # device_map loading for large models
+
+# only needed for the official LS-Merge VAE training script (../external/ls-merge/train_tf_vae.py)
+omegaconf
+tqdm
+wandb
